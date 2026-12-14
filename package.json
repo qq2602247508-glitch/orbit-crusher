@@ -1,0 +1,16 @@
+{
+  "name": "orbit-crusher",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5179",
+    "build": "tsc --noEmit && vite build",
+    "build:youtube": "tsc --noEmit && VITE_TARGET=youtube vite build --outDir dist-youtube",
+    "preview": "vite preview --host 127.0.0.1 --port 5179"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vite": "^6.2.0"
+  }
+}

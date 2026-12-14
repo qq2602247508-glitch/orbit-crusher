@@ -1,0 +1,4 @@
+node_modules/
+dist/
+dist-youtube/
+.DS_Store
